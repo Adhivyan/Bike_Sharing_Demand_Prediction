@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load the trained model
-model = joblib.load("bike_sharing_model.pkl")
+model = joblib.load("bike_sharing_model_compressed.pkl")
 
 st.title("Bike-Sharing Demand Prediction")
 st.write("Predict the number of bike rentals using Machine Learning.")
